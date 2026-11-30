@@ -34,4 +34,4 @@ SCS-SDEs: Deep-Ocean Seismic Detection Pipeline
   
   Python >= 3.8, ObsPy >= 1.3, NumPy, Pandas, SciPy, h5py, Matplotlib
   
-
+	Wang Y, Yang T, Xu M, Xue M, Yu Y, Liu D & Wu Y. Short Duration Events (SDEs) dataset of SCS -V1.0 [Dataset]. Zenodo; 2026. https://doi.org/10.5281/zenodo.21527189
