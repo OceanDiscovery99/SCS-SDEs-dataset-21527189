@@ -1,7 +1,11 @@
 SCS-SDEs: Deep-Ocean Seismic Detection Pipeline
+
   A complete processing pipeline for detecting short-duration events (SDEs) from ocean bottom seismograph (OBS) data in the South China Sea. Built with ObsPy, NumPy, and HDF5.
+  
   Overview
+  
   Raw MSEED -> R01 -> R02 -> R20 -> R40 -> R50 -> R60
+  
   R01 - R01_Data_RemoveRESP.py: Removes instrument response from raw MSEED files using a StationXML response file. Converts units from m/s to um/s.
   R02 - R02_Data_filter.py: Applies bandpass filter (4-30 Hz) to the deconvolved data using multi-process parallelization.
   R20 - R20_STA_LTA_Pick_single_line_3ch_sum.py: Performs STA/LTA triggering on 3-component (HHZ, HH1, HH2) sum waveform. Filters events by duration (0.2-4.0 s) and SNR (>3.0). Outputs filtered event lists and mini-seed waveforms.
